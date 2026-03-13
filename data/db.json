@@ -1,0 +1,24 @@
+{
+  "users": [
+    {
+      "id": "1773361380142",
+      "name": "Mohamed Haseeb",
+      "email": "xyz@gmail.com",
+      "password": "$2b$10$SyAevXQnRYlTxbwMRX5kkuceLqr6naCjpLpV4a2ULrRVZBCQ.G76m",
+      "plan": "pro",
+      "createdAt": "2026-03-13T00:23:00.143Z",
+      "downloads": 1,
+      "licenseKey": "FS-5RIL8O3K-TB1E"
+    },
+    {
+      "id": "1773361569969",
+      "name": "Mohamed Haseeb",
+      "email": "xyz1@gmail.com",
+      "password": "$2b$10$eHho1QgFGB.RCjXQWQlCvuinZXBVGYhGsq3GRpxdhwxtqjLv0ezie",
+      "plan": "free",
+      "createdAt": "2026-03-13T00:26:09.970Z",
+      "downloads": 1
+    }
+  ],
+  "contacts": []
+}
